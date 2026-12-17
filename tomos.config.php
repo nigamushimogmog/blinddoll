@@ -31,7 +31,7 @@ if (!is_string($tomosRoot) || trim($tomosRoot) === '') {
 return [
     'site' => [
         'name' => 'ブラインドドールの館',
-        'description' => '',
+        'description' => '中国で発売されたブラインドドール（盲盒BJD・MJD）の情報を偏りに任せまとめている、個人運営のサイトです。',
         'url' => $siteUrl,
         'base_path' => $basePath,
         'language' => 'ja',
