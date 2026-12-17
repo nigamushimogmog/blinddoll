@@ -37,4 +37,12 @@ draft: false
 
 [小紅書](https://www.xiaohongshu.com/user/profile/5cb3f831000000001201fc5d)
 
+## 旧館のコメントより
+
+旧館（atwiki）のコメント欄に寄せていただいた情報です。価格の部分は省いています。
+
+### パッカペシュウさん 2024-08-25
+
+限定版は確か3種類(芍薬、月下美人、辰年春節の三つ)あったと思います。
+
 旧館：https://w.atwiki.jp/blinddoll/pages/17.html

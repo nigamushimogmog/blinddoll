@@ -35,4 +35,12 @@ draft: false
 
 [小紅書](https://www.xiaohongshu.com/user/profile/621c3fd1000000002102b8eb)
 
+## 旧館のコメントより
+
+旧館（atwiki）のコメント欄に寄せていただいた情報です。価格の部分は省いています。
+
+### 名無しさん 2025-11-11
+
+左から二番目の鳶猫はドロワーズの色移りが激しい
+
 旧館：https://w.atwiki.jp/blinddoll/pages/36.html
