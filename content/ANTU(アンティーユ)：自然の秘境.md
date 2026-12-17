@@ -5,15 +5,17 @@ tags:
   - "PENNY'S BOX"
   - "1/12"
   - "ウィッグ可※要別パーツ"
+description: "中国名：按涂-自然秘境系列／メーカー：PENNY'S BOX(潘妮的宝盒)／BJD／約14cm"
 draft: false
 ---
 
-日本販売名：ANTU(アンティーユ)：自然の秘境
-中国名：按涂-自然秘境系列
-メーカー：PENNY'S BOX(潘妮的宝盒)
+## 基本情報
 
 | 項目 | 内容 |
 | --- | --- |
+| 日本販売名 | ANTU(アンティーユ)：自然の秘境 |
+| 中国名 | 按涂-自然秘境系列 |
+| メーカー | PENNY'S BOX(潘妮的宝盒)（[[PENNY'S BOX]]） |
 | 種類 | BJD |
 | 公式発表スケール | - |
 | ボディタイプ | ヒューマン |
@@ -30,10 +32,10 @@ draft: false
 - 狼ちゃんの靴下は色移りすることがある。
 - PENNY'S BOXのドールは基本的に髪パーツに互換性があるため、同社のほかのシリーズのヘアパーツも装着可能。
 
-[X(旧Twitter)で「#アンティーユ」を検索](https://x.com/search?q=%23%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A6&f=live)
+## リンク
 
-## メーカー関連リンク
+- [メーカーの小紅書](https://www.xiaohongshu.com/user/profile/618de620000000001000f017)
+- [X(旧Twitter)で「#アンティーユ」を検索](https://x.com/search?q=%23%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A6&f=live)
+- [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/28.html)
 
-[小紅書](https://www.xiaohongshu.com/user/profile/618de620000000001000f017)
-
-旧館：https://w.atwiki.jp/blinddoll/pages/28.html
+サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。

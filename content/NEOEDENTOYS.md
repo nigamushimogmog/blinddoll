@@ -1,5 +1,6 @@
 ---
 title: "NEOEDENTOYS"
+description: "NEOEDENTOYSのシリーズ一覧です。"
 draft: false
 ---
 

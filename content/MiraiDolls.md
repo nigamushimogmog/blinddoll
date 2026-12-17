@@ -1,5 +1,6 @@
 ---
 title: "MiraiDolls"
+description: "MiraiDollsのシリーズ一覧です。"
 draft: false
 ---
 

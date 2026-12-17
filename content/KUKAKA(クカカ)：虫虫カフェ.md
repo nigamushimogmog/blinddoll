@@ -6,17 +6,17 @@ tags:
   - "天堂制造Studio"
   - "BJD"
   - "ウィッグ可※要別パーツ"
+description: "中国名：库咔咔《虫虫咖啡厅》／メーカー：天堂制造Studio(MADE IN HEAVEN)／BJD／1/12／約16cm"
 draft: false
 ---
 
-【ご利用上の注意】
-当サイトに掲載されているサイズ等の情報は、有志の計測や公式発表に基づいた参考値です。 ドールの個体差や計測方法により誤差が生じる可能性があるため、本サイトの情報を元に衣装等の制作・販売を行い、万が一支障が出た場合でも、当管理人は一切の責任を負いかねます。 制作の際は、必ずお手元の実機での採寸をお願いいたします。
-日本販売名：KUKAKA(クカカ)：虫虫カフェ
-中国名：库咔咔《虫虫咖啡厅》
-メーカー：天堂制造Studio(MADE IN HEAVEN)
+## 基本情報
 
 | 項目 | 内容 |
 | --- | --- |
+| 日本販売名 | KUKAKA(クカカ)：虫虫カフェ |
+| 中国名 | 库咔咔《虫虫咖啡厅》 |
+| メーカー | 天堂制造Studio(MADE IN HEAVEN) |
 | 種類 | BJD |
 | 公式発表スケール | 1/12 |
 | ボディタイプ | ヒューマン(特殊) |
@@ -34,12 +34,12 @@ draft: false
 - 手〜肘下と足が1/12にしては太いため、おおよその1/12が着られる服も着られない場合がある。また、着せられるが肘下まで外す必要があるときもある。
 - ウィッグ装着用の後頭部パーツは現在入手が少し困難。
 
-[X(旧Twitter)で「#虫虫カフェ」を検索](https://x.com/search?q=%23%E8%99%AB%E8%99%AB%E3%82%AB%E3%83%95%E3%82%A7&f=live)
+## リンク
 
-## メーカー関連リンク
+- [メーカーのX(旧Twitter)](https://x.com/MiH_studio?t=1AzznmenUD_hvQs6_tTE4g&s=09)
+- [メーカーの小紅書](https://www.xiaohongshu.com/user/profile/63d80ac300000000270285a8)
+- [メーカーのDiscord](https://discord.com/invite/cs4CJvEw)
+- [X(旧Twitter)で「#虫虫カフェ」を検索](https://x.com/search?q=%23%E8%99%AB%E8%99%AB%E3%82%AB%E3%83%95%E3%82%A7&f=live)
+- [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/10.html)
 
-[X(旧Twitter)](https://x.com/MiH_studio?t=1AzznmenUD_hvQs6_tTE4g&s=09)
-[小紅書](https://www.xiaohongshu.com/user/profile/63d80ac300000000270285a8)
-[Discord](https://discord.com/invite/cs4CJvEw)
-
-旧館：https://w.atwiki.jp/blinddoll/pages/10.html
+サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。

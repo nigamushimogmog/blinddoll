@@ -1,5 +1,6 @@
 ---
 title: "SIMONTOYS"
+description: "SIMONTOYSのシリーズ一覧です。"
 draft: false
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "NOVO ONEIRO"
+description: "NOVO ONEIROのシリーズ一覧です。"
 draft: false
 ---
 

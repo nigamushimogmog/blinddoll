@@ -4,15 +4,17 @@ tags:
   - "1/6"
   - "UFdoll"
   - "BJD"
+description: "中国名：电视叽系列／メーカー：UFdoll × AUTNA／BJD／1/6／約33cm(耳含む)"
 draft: false
 ---
 
-日本販売名：CATTVチャンネル
-中国名：电视叽系列
-メーカー：UFdoll × AUTNA
+## 基本情報
 
 | 項目 | 内容 |
 | --- | --- |
+| 日本販売名 | CATTVチャンネル |
+| 中国名 | 电视叽系列 |
+| メーカー | UFdoll × AUTNA（[[UFdoll]]） |
 | 種類 | BJD |
 | 公式発表スケール | 1/6 |
 | ボディタイプ | ヒューマン(特殊) |
@@ -29,10 +31,10 @@ draft: false
 - 手や足が大きいため、付属のお洋服は手足を通常サイズのものに取り換えて着替えさせる必要がある。
 - 本来は何かを固定する用の小さい接着剤がついているらしい(情報提供者様のものには入っていなかったそうです)。
 
-[X(旧Twitter)で「#UFdoll」を検索](https://x.com/search?q=%23UFdoll&f=live)
+## リンク
 
-## メーカー関連リンク
+- [メーカーの小紅書](https://www.xiaohongshu.com/user/profile/5ec1473e000000000101fdac)
+- [X(旧Twitter)で「#UFdoll」を検索](https://x.com/search?q=%23UFdoll&f=live)
+- [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/27.html)
 
-[小紅書](https://www.xiaohongshu.com/user/profile/5ec1473e000000000101fdac)
-
-旧館：https://w.atwiki.jp/blinddoll/pages/27.html
+サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。

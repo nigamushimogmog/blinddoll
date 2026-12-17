@@ -1,5 +1,6 @@
 ---
 title: "Unveiled Door"
+description: "Unveiled Doorのシリーズ一覧です。"
 draft: false
 ---
 

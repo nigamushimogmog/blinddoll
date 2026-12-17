@@ -4,15 +4,17 @@ tags:
   - "PENNY'S BOX"
   - "BJD"
   - "ウィッグ可※要別パーツ"
+description: "中国名：桉涂—潮汐密语系列／メーカー：PENNY'S BOX(潘妮的宝盒)／BJD／約23cm(頭から尾の先まで)"
 draft: false
 ---
 
-日本販売名：ANTU(アンティーユ)：潮の秘語
-中国名：桉涂—潮汐密语系列
-メーカー：PENNY'S BOX(潘妮的宝盒)
+## 基本情報
 
 | 項目 | 内容 |
 | --- | --- |
+| 日本販売名 | ANTU(アンティーユ)：潮の秘語 |
+| 中国名 | 桉涂—潮汐密语系列 |
+| メーカー | PENNY'S BOX(潘妮的宝盒)（[[PENNY'S BOX]]） |
 | 種類 | BJD |
 | 公式発表スケール | ｰ |
 | ボディタイプ | マーメイド |
@@ -32,10 +34,10 @@ draft: false
 - 腰のヒレは簡単に取れるので紛失に注意。
 - PENNY'S BOXのドールは基本的に髪パーツに互換性があるため、同社のほかのシリーズのヘアパーツも装着可能。
 
-[X(旧Twitter)で「#アンティーユ」を検索](https://x.com/search?q=%23%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A6&f=live)
+## リンク
 
-## メーカー関連リンク
+- [メーカーの小紅書](https://www.xiaohongshu.com/user/profile/618de620000000001000f017)
+- [X(旧Twitter)で「#アンティーユ」を検索](https://x.com/search?q=%23%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A6&f=live)
+- [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/24.html)
 
-[小紅書](https://www.xiaohongshu.com/user/profile/618de620000000001000f017)
-
-旧館：https://w.atwiki.jp/blinddoll/pages/24.html
+サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。

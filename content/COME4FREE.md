@@ -1,5 +1,6 @@
 ---
 title: "COME4FREE"
+description: "COME4FREEのシリーズ一覧です。"
 draft: false
 ---
 

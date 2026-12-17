@@ -1,5 +1,6 @@
 ---
 title: "HAPPY ENGINE"
+description: "HAPPY ENGINEのシリーズ一覧です。"
 draft: false
 ---
 

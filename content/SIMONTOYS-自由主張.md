@@ -1,5 +1,6 @@
 ---
 title: "SIMONTOYS-自由主張"
+description: "SIMONTOYS-自由主張のシリーズ一覧です。"
 draft: false
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Aiye"
+description: "Aiyeのシリーズ一覧です。"
 draft: false
 ---
 

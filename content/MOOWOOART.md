@@ -1,5 +1,6 @@
 ---
 title: "MOOWOOART"
+description: "MOOWOOARTのシリーズ一覧です。"
 draft: false
 ---
 

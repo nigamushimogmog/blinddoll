@@ -1,5 +1,6 @@
 ---
 title: "UFdoll"
+description: "UFdollのシリーズ一覧です。"
 draft: false
 ---
 

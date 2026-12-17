@@ -1,5 +1,6 @@
 ---
 title: "稚顽TOY CLUB"
+description: "稚顽TOY CLUBのシリーズ一覧です。"
 draft: false
 ---
 

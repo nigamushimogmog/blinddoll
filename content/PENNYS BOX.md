@@ -1,5 +1,6 @@
 ---
 title: "PENNY'S BOX"
+description: "PENNY'S BOXのシリーズ一覧です。"
 draft: false
 ---
 

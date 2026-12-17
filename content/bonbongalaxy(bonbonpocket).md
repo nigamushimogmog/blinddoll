@@ -1,5 +1,6 @@
 ---
 title: "bonbongalaxy(bonbonpocket)"
+description: "bonbongalaxy(bonbonpocket)のシリーズ一覧です。"
 draft: false
 ---
 

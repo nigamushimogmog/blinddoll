@@ -5,17 +5,17 @@ tags:
   - "入れ目"
   - "SIMONTOYS"
   - "BJD"
+description: "中国名：莉洛洛夏日岛屿系列／メーカー：SIMONTOYS／BJD／1/12／約15cm"
 draft: false
 ---
 
-【ご利用上の注意】
-当サイトに掲載されているサイズ等の情報は、有志の計測や公式発表に基づいた参考値です。 ドールの個体差や計測方法により誤差が生じる可能性があるため、本サイトの情報を元に衣装等の制作・販売を行い、万が一支障が出た場合でも、当管理人は一切の責任を負いかねます。 制作の際は、必ずお手元の実機での採寸をお願いいたします。
-日本販売名：SIMONTOYS CLUB DOLL LIRORO(リロロ)「夏日の島」シリーズ
-中国名：莉洛洛夏日岛屿系列
-メーカー：SIMONTOYS
+## 基本情報
 
 | 項目 | 内容 |
 | --- | --- |
+| 日本販売名 | SIMONTOYS CLUB DOLL LIRORO(リロロ)「夏日の島」シリーズ |
+| 中国名 | 莉洛洛夏日岛屿系列 |
+| メーカー | [[SIMONTOYS]] |
 | 種類 | BJD |
 | 公式発表スケール | 1/12 |
 | ボディタイプ | ヒューマン |
@@ -31,12 +31,6 @@ draft: false
 - 初心者におすすめでは、という声もしばしば見かける。
 - 次世代製作が決定して追加生産中止により、若干入手がしにくい。
 
-[X(旧Twitter)で「#リロロ」を検索](https://twitter.com/search?q=%23%E3%83%AA%E3%83%AD%E3%83%AD&f=live)
-
-## メーカー関連リンク
-
-[小紅書](https://www.xiaohongshu.com/user/profile/5cb3f831000000001201fc5d)
-
 ## 旧館のコメントより
 
 旧館（atwiki）のコメント欄に寄せていただいた情報です。価格の部分は省いています。
@@ -45,4 +39,10 @@ draft: false
 
 限定版は確か3種類(芍薬、月下美人、辰年春節の三つ)あったと思います。
 
-旧館：https://w.atwiki.jp/blinddoll/pages/17.html
+## リンク
+
+- [メーカーの小紅書](https://www.xiaohongshu.com/user/profile/5cb3f831000000001201fc5d)
+- [X(旧Twitter)で「#リロロ」を検索](https://twitter.com/search?q=%23%E3%83%AA%E3%83%AD%E3%83%AD&f=live)
+- [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/17.html)
+
+サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。

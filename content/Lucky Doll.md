@@ -1,5 +1,6 @@
 ---
 title: "Lucky Doll"
+description: "Lucky Dollのシリーズ一覧です。"
 draft: false
 ---
 
