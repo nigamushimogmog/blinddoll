@@ -45,4 +45,4 @@ draft: false
 - [X(旧Twitter)で「#リロロ」を検索](https://twitter.com/search?q=%23%E3%83%AA%E3%83%AD%E3%83%AD&f=live)
 - [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/17.html)
 
-サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。
+掲載内容は参考情報です。くわしくは[[ご利用上の注意]]へ。

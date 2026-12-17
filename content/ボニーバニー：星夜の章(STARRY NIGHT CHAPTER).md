@@ -40,4 +40,4 @@ draft: false
 - [X(旧Twitter)で「#ボニーバニー」を検索](https://twitter.com/search?q=%23%E3%83%9C%E3%83%8B%E3%83%BC%E3%83%90%E3%83%8B%E3%83%BC&f=live)
 - [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/16.html)
 
-サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。
+掲載内容は参考情報です。くわしくは[[ご利用上の注意]]へ。

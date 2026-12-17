@@ -41,4 +41,4 @@ draft: false
 - [X(旧Twitter)で「#龍と出会い夢」を検索](https://x.com/search?q=%23%E9%BE%8D%E3%81%A8%E5%87%BA%E4%BC%9A%E3%81%84%E5%A4%A2&f=live)
 - [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/33.html)
 
-サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。
+掲載内容は参考情報です。くわしくは[[ご利用上の注意]]へ。

@@ -37,4 +37,4 @@ draft: false
 - [X(旧Twitter)で「#UFdoll」を検索](https://x.com/search?q=%23UFdoll&f=live)
 - [旧館のこのページ](https://w.atwiki.jp/blinddoll/pages/27.html)
 
-サイズ等は参考値です。衣装などを作る際は、必ずお手元の実機で採寸をお願いいたします。くわしくは[[ご利用上の注意]]へ。
+掲載内容は参考情報です。くわしくは[[ご利用上の注意]]へ。
