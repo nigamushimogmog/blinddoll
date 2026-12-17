@@ -7,8 +7,11 @@
     <p class="wiki-updated"><time datetime="{{ page.updated }}">最終更新日 {{ page.updated }}</time></p>
     {{/ page.show_updated }}
     {{{ page.meta_html }}}
-    {{# page.toc }}
-    {{/ page.toc }}
+    {{# page.tags_html }}
+    <div class="wiki-tags wiki-mobile-tags" aria-label="タグ">
+      {{{ page.tags_html }}}
+    </div>
+    {{/ page.tags_html }}
   </header>
 
   <div class="page-content wiki-content">
